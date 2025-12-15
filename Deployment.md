@@ -12,7 +12,6 @@
 - Setting Up SSL Certificates
 ### 1. Preparing the VPS Environment
 
-#### Get you VPS Hosting here : [Hostinger VPS](https://greatstack.dev/go/hostinger-vps)
 
 Log in to Your VPS in Terminal 
 
@@ -48,7 +47,6 @@ Install Git
 
 ###  2. Setting Up the MongoDB Database
 
-If you want to setup MongoDB on VPS Follow this Guide: [click here](https://github.com/GreatStackDev/notes/blob/main/MongoDB_Setup_on_VPS.md)
 
 ### 3. Deploying the Express and Node.js Backend
 
@@ -65,7 +63,7 @@ Clone Your Backend Repository
  git clone https://github.com/yourusername/your-repo.git
 ```
 ```bash
-git clone git@github.com:PasovitTechnologies/your-repo.git
+git clone git@github.com:yourusername/your-repo.git
 ```
 
 ```bash
@@ -275,4 +273,4 @@ certbot renew --dry-run
 
 If you still need help in deployment:
 
-Contact us on email : greatstackdev@gmail.com
+Contact us on email : sasinarayanan2003@gmail.com
